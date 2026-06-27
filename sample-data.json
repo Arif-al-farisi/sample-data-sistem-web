@@ -1,0 +1,52 @@
+[
+  {
+    "kode": "SRT01",
+    "nama_surat": "Surat Keterangan Aktif Kuliah",
+    "template": "Dengan ini Dekan Fakultas menerangkan bahwa mahasiswa yang tersebut di bawah ini:\n\nNama: [Nama Lengkap]\nNIM: [NIM Mahasiswa]\nSemester: [Semester]\n\nAdalah benar-benar mahasiswa aktif pada tahun akademik berjalan dan yang bersangkutan berkelakuan baik serta tidak sedang menerima sanksi akademik apa pun."
+  },
+  {
+    "kode": "SRT02",
+    "nama_surat": "Surat Permohonan Izin Penelitian",
+    "template": "Dalam rangka penyusunan skripsi/tugas akhir mahasiswa kami yang berjudul '[Judul Skripsi]', dengan ini kami memohon kesediaan Bapak/Ibu untuk memberikan izin pengambilan data, observasi, serta wawancara di instansi yang Bapak/Ibu pimpin kepada mahasiswa berikut:\n\nNama: [Nama Lengkap]\nNIM: [NIM Mahasiswa]"
+  },
+  {
+    "kode": "SRT03",
+    "nama_surat": "Surat Pengantar Magang / KPM",
+    "template": "Guna menyelaraskan teori akademik dengan praktik lapangan melalui program Kuliah Pengabdian Masyarakat (KPM) / Magang, bersama surat ini kami mengantarkan mahasiswa kami untuk melaksanakan program tersebut di instansi Bapak/Ibu terhitung mulai tanggal [Tanggal Mulai] sampai dengan [Tanggal Selesai]."
+  },
+  {
+    "kode": "SRT04",
+    "nama_surat": "Surat Keterangan Bebas Pustaka",
+    "template": "Berdasarkan hasil pemeriksaan data sirkulasi perpustakaan pusat dan fakultas, dengan ini menerangkan bahwa:\n\nNama: [Nama Lengkap]\nNIM: [NIM Mahasiswa]\n\nDinyatakan telah mengembalikan seluruh pinjaman buku, tidak memiliki tunggakan denda administrasi, dan telah menyerahkan salinan softcopy skripsi/tugas akhir."
+  },
+  {
+    "kode": "SRT05",
+    "nama_surat": "Surat Undangan Kegiatan Akademik",
+    "template": "Sehubungan dengan digelarnya agenda [Nama Kegiatan/Seminar] yang diselenggarakan oleh civitas akademika UIN, kami mengharapkan kehadiran Bapak/Ibu untuk dapat berpartisipasi sebagai [Peserta/Pemateri] pada:\n\nHari/Tanggal: [Hari, Tanggal]\nWaktu: [Waktu Acara] WIB\nTempat: [Lokasi Gedung/Ruangan]"
+  },
+  {
+    "kode": "SRT06",
+    "nama_surat": "Surat Permohonan Cuti Akademik",
+    "template": "Melalui surat ini, saya yang bertanda tangan di bawah ini mengajukan permohonan izin untuk mengambil cuti akademik (berhenti kuliah sementara) pada semester [Ganjil/Genap] Tahun Akademik [Tahun] dikarenakan alasan [Alasan Cuti, misal: Masalah Kesehatan/Keluarga]."
+  },
+  {
+    "kode": "SRT07",
+    "nama_surat": "Surat Keterangan Berkelakuan Baik",
+    "template": "Berdasarkan catatan bagian kemahasiswaan, dengan ini menyatakan bahwa:\n\nNama: [Nama Lengkap]\nNIM: [NIM Mahasiswa]\n\nSelama menempuh studi pada program studi kami, yang bersangkutan memiliki catatan disiplin yang baik, taat pada kode etik mahasiswa, serta tidak pernah terlibat dalam tindakan kriminal maupun pelanggaran hukum."
+  },
+  {
+    "kode": "SRT08",
+    "nama_surat": "Surat Rekomendasi Beasiswa",
+    "template": "Saya yang bertanda tangan di bawah ini memberikan rekomendasi penuh kepada:\n\nNama: [Nama Lengkap]\nNIM: [NIM Mahasiswa]\n\nUntuk mengikuti seleksi Program [Nama Beasiswa]. Berdasarkan pengamatan kami, yang bersangkutan memiliki prestasi akademik yang sangat memuaskan, berjiwa kepemimpinan, dan layak dipertimbangkan."
+  },
+  {
+    "kode": "SRT09",
+    "nama_surat": "Surat Peminjaman Fasilitas Kampus",
+    "template": "Dalam rangka menyukseskan kegiatan [Nama Acara Organisasi/UKM], kami selaku panitia pelaksana memohon izin untuk meminjam fasilitas berupa [Nama Ruangan/Alat, misal: Aula Utama / Proyektor] beserta dispensasi penggunaannya pada:\n\nHari/Tanggal: [Hari, Tanggal Acara]\nWaktu: [Waktu Mulai] s.d [Waktu Selesai] WIB"
+  },
+  {
+    "kode": "SRT10",
+    "nama_surat": "Surat Pengantar Bebas Laboratorium",
+    "template": "Diberitahukan kepada bagian administrasi kelulusan, bahwa mahasiswa di bawah ini:\n\nNama: [Nama Lengkap]\nNIM: [NIM Mahasiswa]\n\nTelah menyelesaikan seluruh tanggung jawab praktikum, melakukan pembersihan alat, dan dinyatakan bebas dari segala pinjaman inventaris alat di laboratorium Program Studi."
+  }
+]
